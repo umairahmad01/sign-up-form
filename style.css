@@ -1,0 +1,147 @@
+@font-face {
+    font-family: 'Norse';
+    src: url('./font/Norse-Bold.woff2') format('woff2'),
+        url('./font/Norse-Bold.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+* {
+ padding: 0;
+ margin: 0;
+}
+.container {
+  display: flex;
+  background-color: #f6f6f6;
+}
+.sub-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 500px;
+  margin-left: 30px;
+}
+.cell {
+  margin-top: 130px;
+}
+.para2 {
+  margin-top: 20px;
+}
+.photo {
+  position: relative;
+}
+.pic {
+  background-color: black;
+  opacity: 0.6;
+  position: absolute;
+  padding: 20px 243px;
+  top: 260px;
+  left: -40px;
+}
+.odin {
+  position: absolute;
+  color: white;
+  top: 280px;
+  left: 310px;
+  font-family: "Norse", "Arial";
+  font-size: 6rem;
+}
+form {
+  width: 560px;
+  height: 200px;
+}
+fieldset {
+  border: none;
+
+}
+legend {
+  margin-bottom: 20px;
+  font-size: 1.4rem;
+}
+input {
+  margin-bottom: 40px;
+  width: 190px;
+  border-color: #E5E7EB;
+  border-radius: 3px;
+  border-style: solid;
+  padding: 4.5px;
+  height: 10px;
+  font-family: inherit;
+  font-size: 100%;
+  appearance: none;
+}
+input:focus {
+  box-shadow:1px solid blue;
+}
+input[type="password"]:invalid {
+  border-color: red;
+  border-width: 1px;
+  border-style: solid;
+}
+#first-name {
+  position: relative;
+  top: 19px;
+  left: -77px;
+}
+#last-name {
+  position: relative;
+  top: 19px;
+  left: -74px;
+}
+#email {
+  position: relative;
+  top: 19px;
+  left: -44px;
+}
+#phone-number {
+  position: relative;
+  top: 19px;
+  left: -70px;
+}
+label[for="phone-number"] {
+  position: relative;
+  left: 30px;
+
+}
+#password {
+  position: relative;
+  top: 19px;
+  left: -67px;
+}
+#confirm-passwd {
+  position: relative;
+  top: -40px;
+  left: 279px;
+}
+label[for="confirm-passwd"] {
+  position: relative;
+  left: 9px;
+}
+button {
+  background-color: #596D48;
+  color: white;
+  height: 40px;
+  width: 180px;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+.cell p {
+  font-size: 20px;
+  font-family: sans-serif;
+}
+.cell div {
+  font-size: 20px;
+  font-family: sans-serif;
+}
+.btn {
+  font-size: 1.3rem;
+  position: relative;
+  top: -100px;
+}
+span {
+  color: green;
+}
